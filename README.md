@@ -1,8 +1,8 @@
 # CTF Write-ups
 
 <p align="center">
-  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-130-9B59B6?style=flat-square">
-  <img alt="events" src="https://img.shields.io/badge/events-15-2ea043?style=flat-square">
+  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-131-9B59B6?style=flat-square">
+  <img alt="events" src="https://img.shields.io/badge/events-16-2ea043?style=flat-square">
   <img alt="categories" src="https://img.shields.io/badge/categories-11-1f6feb?style=flat-square">
 </p>
 
@@ -11,7 +11,7 @@
   Written by <a href="https://github.com/Roma476">Roma476</a>: 17-year-old CS student and cybersecurity enthusiast.
 </p>
 
-> 130 write-ups from OliCyber, m0leCon, ITSOS CTF, Team Radium training and POCTF 2026, covering web, binary/pwn, crypto, network, misc, OSINT, exploitation, forensics, game hacking, reverse engineering and steganography.
+> 131 write-ups from OliCyber, m0leCon, ITSOS CTF, Team Radium training and POCTF 2026, covering web, binary/pwn, crypto, network, misc, OSINT, exploitation, forensics, game hacking, reverse engineering and steganography.
 
 ## About
 
@@ -21,9 +21,9 @@ This repository is where I write down how I solved each challenge. I try to focu
 
 | | |
 |---|---|
-| Write-ups | 130 |
-| Events | 15 (2021-2026) |
-| Categories | web 34, binary/pwn 17, crypto 14, misc 14, OSINT 10, exploitation 8, forensics 8, reverse engineering 8, steganography 8, game hacking 5, network 4 |
+| Write-ups | 131 |
+| Events | 16 (2021-2026) |
+| Categories | web 34, binary/pwn 18, crypto 14, misc 14, OSINT 10, exploitation 8, forensics 8, reverse engineering 8, steganography 8, game hacking 5, network 4 |
 | First blood | 2 - HTTP Cats and zzzzzzzz (ITSOS CTF 2026) |
 
 ## Start here
@@ -33,7 +33,7 @@ If you only read a few, these are the ones I would pick:
 | Write-up | Event | Category | Why start here |
 |---|---|---|---|
 | [HTTP Cats](team-radium-training/web/http-cats.md) | ITSOS CTF 2026 | web | First blood; the solution is hidden in HTTP status codes. |
-| [zzzzzzzz](team-radium-training/web/zzzzzzzz.md) | ITSOS CTF 2026 | web | First blood; mass assignment promotes a worker bee to queen and unlocks a hidden admin endpoint. |
+| [L'ultima Parola](olicyber/2026-national/binary/l%27ultima-parola.md) | OliCyber 2026 - National final | binary | The comparison runs in atexit handlers; invert twist and scramble to recover the password. |
 | [mappa](olicyber/2026-territorial/binary/mappa.md) | OliCyber 2026 - Territorial selection | binary | Reversing a flag checker step by step. |
 | [Following the Money](POCTF%202026/osint/following-the-money/following-the-money.md) | POCTF 2026 | osint | Hardest OSINT: combining image metadata, astrometry and a financial trail to recover the location. |
 | [MIC](olicyber/2024-national/binary/MIC.md) | OliCyber 2024 - National final | binary | Binary exploitation at the national final, with mitigations enabled. |
@@ -128,11 +128,15 @@ Every write-up, grouped by year and event. POCTF 2026 is grouped by wave, matchi
       <a href="olicyber/2025-territorial/crypto/insecure-passphrase-generator.md">Insecure Passphrase Generator</a> (crypto, 235)</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3"><b>2026</b></td>
+      <td align="center" rowspan="4"><b>2026</b></td>
       <td>OliCyber 2026 - Territorial selection</td>
       <td><a href="olicyber/2026-territorial/binary/mappa.md">mappa</a> (binary, 54)<br>
       <a href="olicyber/2026-territorial/binary/trace-the-void.md">Trace the void</a> (binary, 93)<br>
       <a href="olicyber/2026-territorial/web/useless-login.md">Useless login</a> (web, 143)</td>
+    </tr>
+    <tr>
+      <td>OliCyber 2026 - National final</td>
+      <td><a href="olicyber/2026-national/binary/l%27ultima-parola.md">L'ultima Parola</a> (binary, 15)</td>
     </tr>
     <tr>
       <td>ITSOS CTF 2026</td>
