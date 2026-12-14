@@ -1,7 +1,7 @@
 # CTF Write-ups
 
 <p align="center">
-  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-66-9B59B6?style=flat-square">
+  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-68-9B59B6?style=flat-square">
   <img alt="events" src="https://img.shields.io/badge/events-15-2ea043?style=flat-square">
   <img alt="categories" src="https://img.shields.io/badge/categories-6-1f6feb?style=flat-square">
 </p>
@@ -11,7 +11,7 @@
   Written by <a href="https://github.com/Roma476">Roma476</a>: 17-year-old CS student and cybersecurity enthusiast.
 </p>
 
-> 66 write-ups from OliCyber, m0leCon, ITSOS CTF and Team Radium training, covering web, binary/pwn, crypto, network, misc and OSINT.
+> 68 write-ups from OliCyber, m0leCon, ITSOS CTF and Team Radium training, covering web, binary/pwn, crypto, network, misc and OSINT.
 
 ## About
 
@@ -21,9 +21,9 @@ This repository is where I write down how I solved each challenge. I try to focu
 
 | | |
 |---|---|
-| Write-ups | 66 |
+| Write-ups | 68 |
 | Events | 15 (2021-2026) |
-| Categories | web 26, binary/pwn 22, crypto 6, misc 5, OSINT 2, network 5 |
+| Categories | web 27, binary/pwn 22, crypto 6, misc 6, OSINT 2, network 5 |
 | First blood | 2 - HTTP Cats and zzzzzzzz (ITSOS CTF 2026) |
 
 ## Start here
@@ -140,7 +140,9 @@ Every write-up, grouped by year and event. The text in parentheses next to each 
     </tr>
     <tr>
       <td>OliCyber 2026 - National final</td>
-      <td><a href="olicyber/2026-national/binary/l%27ultima-parola.md">L'ultima Parola</a> (binary, 15)</td>
+      <td><a href="olicyber/2026-national/binary/l%27ultima-parola.md">L'ultima Parola</a> (binary, 15)<br>
+      <a href="olicyber/2026-national/misc/loose-ends.md">loose-ends</a> (misc, 20)<br>
+      <a href="olicyber/2026-national/web/password-login.md">Password Login</a> (web, 27)</td>
     </tr>
     <tr>
       <td>ITSOS CTF 2026</td>
