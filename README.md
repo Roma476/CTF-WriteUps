@@ -1,7 +1,7 @@
 # CTF Write-ups
 
 <p align="center">
-  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-69-9B59B6?style=flat-square">
+  <img alt="write-ups" src="https://img.shields.io/badge/write--ups-70-9B59B6?style=flat-square">
   <img alt="events" src="https://img.shields.io/badge/events-15-2ea043?style=flat-square">
   <img alt="categories" src="https://img.shields.io/badge/categories-6-1f6feb?style=flat-square">
 </p>
@@ -11,7 +11,7 @@
   Written by <a href="https://github.com/Roma476">Roma476</a>: 17-year-old CS student and cybersecurity enthusiast.
 </p>
 
-> 69 write-ups from OliCyber, m0leCon, ITSOS CTF and Team Radium training, covering web, binary/pwn, crypto, network, misc and OSINT.
+> 70 write-ups from OliCyber, m0leCon, ITSOS CTF and Team Radium training, covering web, binary/pwn, crypto, network, misc and OSINT.
 
 ## About
 
@@ -21,9 +21,9 @@ This repository is where I write down how I solved each challenge. I try to focu
 
 | | |
 |---|---|
-| Write-ups | 69 |
+| Write-ups | 70 |
 | Events | 15 (2021-2026) |
-| Categories | web 27, binary/pwn 22, crypto 6, misc 7, OSINT 2, network 5 |
+| Categories | web 27, binary/pwn 22, crypto 6, misc 8, OSINT 2, network 5 |
 | First blood | 2 - HTTP Cats and zzzzzzzz (ITSOS CTF 2026) |
 
 ## Start here
@@ -129,7 +129,8 @@ Every write-up, grouped by year and event. The text in parentheses next to each 
       <td>OliCyber 2025 - Territorial selection</td>
       <td><a href="olicyber/2025-territorial/binary/baity5.md">Baity5</a> (binary, 211)<br>
       <a href="olicyber/2025-territorial/web/la-pazienza-%C3%A8-la-virt%C3%B9-dei-forti.md">La pazienza è la virtù dei forti</a> (web, 617)<br>
-      <a href="olicyber/2025-territorial/crypto/insecure-passphrase-generator.md">Insecure Passphrase Generator</a> (crypto, 235)</td>
+      <a href="olicyber/2025-territorial/crypto/insecure-passphrase-generator.md">Insecure Passphrase Generator</a> (crypto, 235)<br>
+      <a href="olicyber/2025-territorial/misc/trasportando-file.md">Trasportando file</a> (misc, 98)</td>
     </tr>
     <tr>
       <td align="center" rowspan="3"><b>2026</b></td>
